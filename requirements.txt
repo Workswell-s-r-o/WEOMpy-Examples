@@ -1,0 +1,5 @@
+ffmpeg-python==0.2.0
+numpy==2.3.1
+PyQt5==5.15.11
+opencv-python==4.11.0.86
+weompy==1.6.164
